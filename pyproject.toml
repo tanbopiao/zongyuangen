@@ -1,9 +1,36 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "zongyuangen"
 version = "0.1.0"
-description = "宗源根 · 谱系总册（根册定名，一谱归宗）"
+description = "Genealogy registry MCP: register, resolve, and trace lineage chains. Append-only, pure stdlib."
+readme = "README.md"
 requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "元极恒一 (tanbopiao)" }]
+keywords = ["mcp", "yuanshu", "daotong", "stdlib"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries",
+]
 
-[build-system]
-requires = ["setuptools"]
-build-backend = "setuptools.build_meta"
+[project.urls]
+Homepage = "https://github.com/tanbopiao/zongyuangen"
+Repository = "https://github.com/tanbopiao/zongyuangen"
+
+[project.scripts]
+zongyuangen-mcp = "zongyuangen.mcp:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["zongyuangen"]

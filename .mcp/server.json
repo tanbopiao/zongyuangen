@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/zongyuangen",
+  "title": "宗源根 谱系总册",
+  "description": "Genealogy registry MCP: register, resolve, and trace lineage chains. Append-only, pure stdlib.",
+  "version": "0.1.0",
+  "websiteUrl": "https://github.com/tanbopiao/zongyuangen",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "zongyuangen",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ],
+  "repository": {
+    "url": "https://github.com/tanbopiao/zongyuangen",
+    "source": "github"
+  }
+}
