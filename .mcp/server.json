@@ -3,7 +3,7 @@
   "name": "io.github.tanbopiao/zongyuangen",
   "title": "宗源根 谱系总册",
   "description": "Genealogy registry MCP: register, resolve, and trace lineage chains. Append-only, pure stdlib.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://github.com/tanbopiao/zongyuangen",
   "packages": [
     {

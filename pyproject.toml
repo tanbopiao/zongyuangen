@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "zongyuangen"
-version = "0.1.0"
-description = "Genealogy registry MCP: register, resolve, and trace lineage chains. Append-only, pure stdlib."
+version = "0.1.1"
+description = "Genealogy registry MCP: register, resolve, and trace lineage chains. Append-only, pure stdlib. mcprush.com-f8b2a802852c66b89077262b"
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
