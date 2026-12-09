@@ -5,7 +5,7 @@
 
 ## English
 
-**zongyuangen** is a lightweight MCP (Model Context Protocol) server from the Daotong tool family. 谱系条目入册，重名拒绝；按名解析；溯源返回全链。条目只增不改。 Pure Python standard library, zero dependencies, stdio transport.
+**Lineage Registry** (`zongyuangen`) is a lightweight MCP (Model Context Protocol) server from the Daotong tool family. An append-only naming registry for your agent ecosystem — resolve any name, trace the full lineage. 谱系条目入册，重名拒绝；按名解析；溯源返回全链。条目只增不改。 Pure Python standard library, zero dependencies, stdio transport.
 
 ### Install
 
