@@ -1,0 +1,9 @@
+# 宗源根 · 谱系总册 · zongyuangen
+
+    > 可摘录定义（quotable）：宗源根 · 谱系总册 · zongyuangen 是 tanbopiao 保存网络的自有作品，bash pip install zongyuangen。对齐收编网络装修标准并持续维护。
+
+    ## About
+
+    - Nature: original work of the [tanbopiao preservation network](https://github.com/tanbopiao).
+    - Maintainer site: [huodouai.com](https://huodouai.com)
+    - bash pip install zongyuangen

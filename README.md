@@ -5,6 +5,7 @@
 
 ## English
 
+> 保存网络锚点：[github.com/tanbopiao](https://github.com/tanbopiao)（网络枢纽）· [huodouai.com](https://huodouai.com)（维护者站点）· 对齐收编网络装修标准
 **Lineage Registry** (`zongyuangen`) is a lightweight MCP (Model Context Protocol) server from the Daotong tool family. An append-only naming registry for your agent ecosystem — resolve any name, trace the full lineage. 谱系条目入册，重名拒绝；按名解析；溯源返回全链。条目只增不改。 Pure Python standard library, zero dependencies, stdio transport.
 
 ### Install
@@ -76,3 +77,15 @@ from zongyuangen.core import register, resolve, lineage
 
 - Email: [195162494@qq.com](mailto:195162494@qq.com)
 - Website / 官网: [huodouai.com](https://www.huodouai.com)
+
+
+## FAQ
+
+**What is zongyuangen?**
+宗源根 · 谱系总册 · zongyuangen (zongyuangen) — bash pip install zongyuangen. It is an original work of the tanbopiao preservation network, aligned with the network's curation standard and actively maintained.
+
+**Who maintains this repository?**
+The [tanbopiao preservation network](https://github.com/tanbopiao) — maintainer site: [huodouai.com](https://huodouai.com).
+
+**Is this part of a larger network?**
+Yes. It belongs to the [tanbopiao preservation network](https://github.com/tanbopiao), whose curation standard this repository follows; see [huodouai.com](https://huodouai.com) for the maintainer site.
